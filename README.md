@@ -220,6 +220,16 @@ clipy models download english-fast          # on-device speech, one-time downloa
 clipy speech install                        # the engine that runs it (about 35 MB)
 clipy record --local --max 120              # press Enter or Ctrl-C to stop
 ```
+#### Windows quick-start notes
+
+On Windows, ensure FFmpeg is installed and available on your PATH.
+
+Run `clipy doctor --local` to verify that the local model, speech engine,
+and screen capture dependencies are ready before recording.
+
+Use `clipy sources --local` to list available displays.
+
+Add `--mic` to `clipy record` only when you want to capture microphone audio.
 
 The last line prints the path of `recording.arec`. Give that path to your
 agent. `clipy context import demo.mov --local` does the same for a video file,
